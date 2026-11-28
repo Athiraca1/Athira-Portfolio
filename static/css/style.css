@@ -80,7 +80,7 @@ a {
   align-items: center;
   text-decoration: none;
   font-weight: 800;
-  font-size: 21px;
+  font-size: 30px;
 }
 .brand-mark {
   display: grid;
@@ -255,7 +255,7 @@ a {
   flex-direction: column;
   justify-content: flex-end;
 }
-.profile-monogram {
+.profile-icon {
   position: absolute;
   right: 32px;
   top: 36px;
@@ -265,9 +265,17 @@ a {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  font: 700 31px "Manrope";
   color: #a9bcff;
   z-index: 1;
+}
+.profile-icon svg {
+  width: 42px;
+  height: 42px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
 }
 .card-orbit {
   position: absolute;
@@ -905,10 +913,9 @@ html[data-theme="dark"] .contact-bottom a {
   .hero-card {
     height: 340px;
   }
-  .profile-monogram {
+  .profile-icon {
     width: 76px;
     height: 76px;
-    font-size: 25px;
   }
   .trust-inner {
     justify-content: center;

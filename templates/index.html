@@ -28,9 +28,8 @@
     <header class="site-header">
       <div class="nav-wrap">
         <a class="brand" href="#home" aria-label="{{ profile.name }} home"
-          ><span class="brand-mark">A</span
           ><span
-            >ATHIRA CHERUKUNNAM ARUMUGHAN<span class="brand-dot"></span></span
+            >Athira Arumughan</span
         ></a>
         <button
           class="menu-toggle"
@@ -88,7 +87,14 @@
         <aside class="hero-card" aria-label="Professional focus">
           <div class="card-orbit orbit-one"></div>
           <div class="card-orbit orbit-two"></div>
-          <div class="profile-monogram">ACA</div>
+          <div class="profile-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M12 12h.01" />
+              <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+              <path d="M22 13a18.15 18.15 0 0 1-20 0" />
+              <rect width="20" height="14" x="2" y="6" rx="2" />
+            </svg>
+          </div>
           <p class="hero-card-label">MY PROFESSIONAL FOCUS</p>
 
           <div class="focus-list">
@@ -280,11 +286,7 @@
     <footer class="site-footer">
       <div class="section-shell footer-inner">
         <div class="footer-brand-group">
-          <a class="brand" href="#home"
-            ><span class="brand-mark">A</span
-            ><span
-              >Athira Cherukunnam Arumughan<span class="brand-dot"></span></span
-          ></a>
+          
           <a
             class="footer-social-link"
             href="{{ profile.linkedin }}"
