@@ -685,45 +685,29 @@ a {
   font-size: 15px;
   color: #61708c;
   max-width: 390px;
-  margin: 20px 0 0;
+  margin: 0;
 }
-.contact-card {
-  background: white;
-  border: 1px solid #dce5fa;
-  border-radius: 16px;
-  padding: 28px;
-  box-shadow: 0 20px 55px rgba(40, 68, 130, 0.09);
-}
-.contact-label {
-  font-size: 12px;
-  letter-spacing: 0.15em;
-  color: #71809c;
-  font-weight: 700;
-}
-.contact-email {
-  display: flex;
-  justify-content: space-between;
-  gap: 10px;
+.contact-cta {
+  display: inline-flex;
   align-items: center;
-  color: #345eea;
-  font: 700 clamp(16px, 2.0vw, 21px) "Manrope";
-  text-decoration: none;
-  margin: 15px 0 30px;
-  overflow-wrap: anywhere;
-}
-.contact-bottom {
-  display: flex;
-  justify-content: space-between;
-  gap: 10px;
-  border-top: 1px solid #e5eaf3;
-  padding-top: 15px;
-  color: #71809c;
-  font-size: 12px;
-}
-.contact-bottom a {
-  color: #345eea;
-  text-decoration: none;
+  justify-content: center;
+  justify-self: end;
+  padding: 14px 24px;
+  border: 1px solid var(--navy);
+  border-radius: 10px;
+  background: var(--navy);
+  color: var(--white);
+  font-size: 17px;
   font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    background-color 0.2s;
+}
+.contact-cta:hover {
+  transform: translateY(-2px);
+  background: var(--navy-2);
 }
 .site-footer {
   background: var(--navy);
@@ -767,6 +751,13 @@ a {
   width: 20px;
   height: 20px;
   fill: currentColor;
+}
+.footer-email-link svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
 }
 .footer-social-link:hover,
 .footer-social-link:focus-visible {
@@ -812,23 +803,8 @@ html[data-theme="dark"] {
 html[data-theme="dark"] .contact-section {
   background: #182744;
 }
-html[data-theme="dark"] .contact-card {
-  background: #202f4b;
-  border-color: #34496c;
-}
-html[data-theme="dark"] .contact-copy,
-html[data-theme="dark"] .contact-label,
-html[data-theme="dark"] .contact-bottom {
+html[data-theme="dark"] .contact-copy {
   color: #aebbd1;
-}
-html[data-theme="dark"] .contact-email {
-  color: #a7b9ff;
-}
-html[data-theme="dark"] .contact-bottom {
-  border-color: #3b4b67;
-}
-html[data-theme="dark"] .contact-bottom a {
-  color: #a7b9ff;
 }
 @media (max-width: 850px) {
   .primary-nav {
@@ -1000,9 +976,6 @@ html[data-theme="dark"] .contact-bottom a {
   }
   .contact-inner {
     gap: 28px;
-  }
-  .contact-card {
-    padding: 22px;
   }
   .footer-inner {
     flex-wrap: wrap;
