@@ -31,8 +31,10 @@
   const themeIcon = document.querySelector('.theme-icon');
   const storedTheme = localStorage.getItem('athira-theme');
 
-  if (storedTheme === 'dark') {
+  if (storedTheme !== 'light') {
     document.documentElement.dataset.theme = 'dark';
+  } else {
+    delete document.documentElement.dataset.theme;
   }
 
   const updateThemeButton = () => {
