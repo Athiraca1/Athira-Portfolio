@@ -8,7 +8,7 @@
       name="description"
       content="Portfolio of Athira Arumughan — Systems Analyst, Application Support and technology professional in Calgary, Alberta."
     />
-    <title>{{ profile.name }}</title>
+    <title>Athira Arumughan</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -17,7 +17,7 @@
     />
     <link
       rel="stylesheet"
-      href="{{ url_for('static', filename='css/style.css') }}"
+      href="./static/css/style.css"
     />
     <script>
       document.documentElement.classList.add("js");
@@ -27,7 +27,7 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="nav-wrap">
-        <a class="brand" href="#home" aria-label="{{ profile.name }} home"
+        <a class="brand" href="#home" aria-label="Athira Arumughan home"
           ><span
             >Athira Arumughan</span
         ></a>
@@ -66,16 +66,15 @@
             <span class="status-dot"></span> OPEN TO THE RIGHT OPPORTUNITY
             <span class="eyebrow-line"></span>
           </div>
-          <p class="hero-kicker">{{ profile.location }}</p>
-
-          <p class="hero-intro">{{ profile.intro }}</p>
-          <p class="hero-summary">{{ profile.summary }}</p>
+          <p class="hero-kicker">Calgary, Alberta, Canada</p>
+    
+          <p class="hero-summary">IT professional with 7+ years of experience across enterprise application support, business analysis, systems analysis, quality assurance, and technology operations. Experienced in gathering and analyzing business requirements, understanding business processes, identifying operational gaps, performing root cause analysis, and translating business needs into effective technical solutions. My background spans application support, software development, system integration, process improvement, and data reporting. I enjoy collaborating with business stakeholders and cross-functional teams to analyze challenges, improve workflows, and deliver solutions that align technology with business objectives. I bring a combination of technical expertise, analytical thinking, problem-solving, and stakeholder communication to drive business and technology improvements.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#projects"
               >Explore my work <span aria-hidden="true">↗</span></a
             ><a
               class="button button-secondary"
-              href="mailto:{{ profile.email }}"
+              href="mailto:athiraca1@gmail.com"
               >Get in touch</a
             >
           </div>
@@ -123,23 +122,45 @@
             </div>
           </div>
           <div class="timeline">
-            {% for job in experience %}
             <article class="timeline-item">
-              <div class="timeline-date">
-                {{ job.period }}<span>{{ job.location }}</span>
-              </div>
+              <div class="timeline-date">May 2022 - Present<span>Calgary, Alberta</span></div>
               <div class="timeline-content">
                 <span class="timeline-marker"></span>
-                <h3>{{ job.role }}</h3>
-                <p class="company">{{ job.company }}</p>
+                <h3>Service Desk Analyst / QA Analyst</h3>
+                <p class="company">Compugen Inc. · Supporting Cenovus Energy</p>
                 <ul>
-                  {% for bullet in job.bullets %}
-                  <li>{{ bullet }}</li>
-                  {% endfor %}
+                  <li>Provide enterprise technical support and investigate user-reported incidents across business systems and end-user technology.</li>
+                  <li>Review ticket, survey, and service data to identify recurring issues and support operational reporting.</li>
+                  <li>Contribute to QA activities, documentation, knowledge sharing, and service improvement initiatives.</li>
+                  <li>Use Power Automate to support workflow automation and reduce repetitive manual steps.</li>
+                  <li>Collaborate with users, delivery teams, and technical stakeholders to coordinate issue resolution.</li>
                 </ul>
               </div>
             </article>
-            {% endfor %}
+            <article class="timeline-item">
+              <div class="timeline-date">April 2021 - May 2021<span>Regina, Saskatchewan</span></div>
+              <div class="timeline-content">
+                <span class="timeline-marker"></span>
+                <h3>Service Desk Analyst Intern</h3>
+                <p class="company">FCC</p>
+                <ul><li>Supported service desk operations and developed practical experience in user support, issue triage, and IT service processes.</li></ul>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-date">November 2016 - February 2020<span>Chennai, India</span></div>
+              <div class="timeline-content">
+                <span class="timeline-marker"></span>
+                <h3>Mainframe Application Support Analyst</h3>
+                <p class="company">DXC Technology</p>
+                <ul>
+                  <li>Supported business-critical enterprise applications and resolved complex production issues.</li>
+                  <li>Analyzed business and technical requirements for application enhancements and defect resolution.</li>
+                  <li>Implemented application fixes and performed functional, integration, regression, and UAT testing.</li>
+                  <li>Collaborated with development, QA, and business teams throughout the SDLC.</li>
+                  <li>Supported release management, change coordination, disaster recovery testing, and application improvements.</li>
+                </ul>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -149,14 +170,11 @@
           <p class="eyebrow">SKILLS</p>
         </div>
         <div class="skills-grid">
-          {% for group, items in skills.items() %}
-          <article class="skill-card">
-            <h3>{{ group }}</h3>
-            <div class="skill-tags">
-              {% for item in items %}<span>{{ item }}</span>{% endfor %}
-            </div>
-          </article>
-          {% endfor %}
+          <article class="skill-card"><h3>Application &amp; Service Support</h3><div class="skill-tags"><span>Application Support</span><span>Incident Management</span><span>Problem Management</span><span>Root-Cause Analysis</span><span>ITIL Practices</span><span>ServiceNow</span><span>BMC Remedy</span><span>Maximo</span><span>Change Management</span><span>Knowledge Management</span><span>QA &amp; Testing</span><span>Service Delivery</span></div></article>
+          <article class="skill-card"><h3>Business Analysis &amp; Process Improvement</h3><div class="skill-tags"><span>Requirements Gathering</span><span>Stakeholder Engagement</span><span>Business Process Analysis</span><span>Process Mapping</span><span>Microsoft Visio</span><span>Gap Analysis</span><span>Workflow Improvement</span><span>Current-State &amp; Future-State Analysis</span><span>Functional Requirements</span><span>Business Documentation</span><span>UAT Coordination</span></div></article>
+          <article class="skill-card"><h3>Development &amp; Integration</h3><div class="skill-tags"><span>Python</span><span>SQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>C#</span><span>Django</span><span>ASP.NET</span><span>React</span><span>REST APIs</span><span>PowerShell</span><span>Git &amp; GitHub</span></div></article>
+          <article class="skill-card"><h3>Data &amp; Automation</h3><div class="skill-tags"><span>Power BI</span><span>Excel</span><span>SQL Server</span><span>Power Automate</span><span>Excel VBA</span><span>Reporting</span><span>KPI Reporting</span><span>Data Analysis</span><span>Data validation</span><span>AI-assisted Development</span></div></article>
+          <article class="skill-card"><h3>Platforms &amp; Tools</h3><div class="skill-tags"><span>Microsoft 365</span><span>SharePoint Online</span><span>Microsoft Teams</span><span>Active Directory</span><span>Entra ID</span><span>Microsoft Intune</span><span>SCCM</span><span>Exchange Online</span><span>Azure</span><span>AWS</span><span>Azure DevOps</span><span>VMware</span><span>Citrix</span><span>Windows</span><span>Windows Server</span><span>Linux</span><span>macOS</span><span>Unix</span><span>Docker</span><span>Postman</span><span>Selenium</span><span>Visual Studio</span><span>Figma</span></div></article>
         </div>
       </section>
 
@@ -198,25 +216,11 @@
             </div>
           </div>
           <div class="projects-grid">
-            {% for project in projects %}
-            <article
-              class="project-card"
-              data-category="{{ project.category }}"
-            >
-              {% if project.github %}
-              <a
-                class="project-card-link"
-                href="{{ project.github }}"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="View {{ project.title }} on GitHub"
-                title="View on GitHub"
-              >
-                {% endif %}
+            <article class="project-card" data-category="Personal Projects">
+              <a class="project-card-link" href="https://github.com/Athiraca1/3D-Printing-Project" target="_blank" rel="noopener noreferrer" aria-label="View 3D Print Store on GitHub" title="View on GitHub">
                 <div class="project-body">
                   <div class="project-title-row">
-                    <h3>{{ project.title }}</h3>
-                    {% if project.github %}
+                    <h3>3D Print Store</h3>
                     <span class="project-github-icon" aria-hidden="true">
                       <svg viewBox="0 0 16 16" focusable="false">
                         <path
@@ -224,20 +228,15 @@
                         />
                       </svg>
                     </span>
-                    {% endif %}
                   </div>
-                  <p>{{ project.description }}</p>
+                  <p>A full-featured Django application built to power a customizable 3D printing storefront. This platform enables seamless product management, dynamic order processing, and real-time customization for both customers and administrators. With a modern and responsive frontend styled using Tailwind CSS, and a robust backend architecture, this application delivers a smooth and intuitive user experience.</p>
                   <div class="project-tags">
-                    {% for tag in project.tags %}<span>{{ tag }}</span>{% endfor
-                    %}
+                    <span>Python</span><span>Django</span><span>MySQL</span><span>Tailwind CSS</span><span>Selenium</span>
                   </div>
-                  <p class="project-note">{{ project.note }}</p>
+                  <p class="project-note">Academic work from full-stack development studies.</p>
                 </div>
-                {% if project.github %}
               </a>
-              {% endif %}
             </article>
-            {% endfor %}
           </div>
         </div>
       </section>
@@ -247,16 +246,9 @@
           <p class="eyebrow">EDUCATION</p>
         </div>
         <div class="education-list">
-          {% for item in education %}
-          <article class="education-item">
-            <div class="education-icon" aria-hidden="true">✳</div>
-            <div>
-              <h3>{{ item.qualification }}</h3>
-              <p>{{ item.institution }}</p>
-            </div>
-            <span class="education-period">{{ item.period }}</span>
-          </article>
-          {% endfor %}
+          <article class="education-item"><div class="education-icon" aria-hidden="true">✳</div><div><h3>Full Stack Web Development</h3><p>University of Alberta</p></div><span class="education-period">2024 - 2026</span></article>
+          <article class="education-item"><div class="education-icon" aria-hidden="true">✳</div><div><h3>Technology Support Professional</h3><p>British Columbia Institute of Technology (BCIT)</p></div><span class="education-period">2020 - 2021</span></article>
+          <article class="education-item"><div class="education-icon" aria-hidden="true">✳</div><div><h3>Bachelor of Engineering · Electronics &amp; Communication</h3><p>Anna University, India</p></div><span class="education-period">2012 - 2016</span></article>
         </div>
       </section>
 
@@ -266,7 +258,7 @@
             Have an opportunity, a challenge to solve, or a project in mind?
             I'd be happy to connect.
           </p>
-          <a class="contact-cta" href="mailto:{{ profile.email }}">Get in touch</a>
+          <a class="contact-cta" href="mailto:athiraca1@gmail.com">Get in touch</a>
         </div>
       </section>
     </main>
@@ -276,7 +268,7 @@
           
           <a
             class="footer-social-link"
-            href="{{ profile.linkedin }}"
+            href="https://www.linkedin.com/in/athiraca/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Visit Athira on LinkedIn"
@@ -290,7 +282,7 @@
           </a>
           <a
             class="footer-social-link"
-            href="{{ profile.github }}"
+            href="https://github.com/Athiraca1"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Visit Athira on GitHub"
@@ -304,7 +296,7 @@
           </a>
           <a
             class="footer-social-link footer-email-link"
-            href="mailto:{{ profile.email }}"
+            href="mailto:athiraca1@gmail.com"
             aria-label="Email Athira"
             title="Email"
           >
@@ -315,9 +307,9 @@
           </a>
         </div>
 
-        <span>© <span id="year">2026</span> {{ profile.name }}</span>
+        <span>© <span id="year">2026</span> Athira Arumughan</span>
       </div>
     </footer>
-    <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+    <script src="./static/js/main.js" defer></script>
   </body>
 </html>

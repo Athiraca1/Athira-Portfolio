@@ -17,24 +17,6 @@ I enjoy understanding business challenges, analyzing requirements, identifying p
 - **Development:** Python, Flask, Django, JavaScript, React, HTML, CSS, REST APIs.
 - **IT Service Management:** ITIL Practices, ServiceNow, BMC Remedy, Knowledge Management.
 
-## Featured Projects
-
-This portfolio includes selected projects demonstrating my experience in application development, problem-solving, responsive web design, and technology solutions.
-
-- Personal Portfolio – Flask
-- 3D Print Store – Django Application
-
-## Technology Stack
-
-| Category | Technologies |
-|---|---|
-| Backend | Python, Flask, Django |
-| Frontend | HTML5, CSS3, JavaScript, React |
-| Database | MySQL, SQL |
-| Tools | Git, GitHub, VS Code |
-| Design | Responsive Design, Mobile-First UI/UX |
-| Data & Reporting | Excel, Power BI |
-
 ## Career Interests
 
 Interested in opportunities across:
